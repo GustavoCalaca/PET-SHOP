@@ -1,0 +1,40 @@
+import { useState } from 'react';
+
+function CadastroDoenca() {
+  const [nome, setNome] = useState('');
+  const [caracteristica, setCaracteristica] = useState('');
+
+  function salvarDoenca() {
+    console.log('Nome da doença:', nome);
+    console.log('Característica:', caracteristica);
+  }
+
+  return (
+    <>
+      <div className='container'>
+        <h1>Cadastro de Doença </h1>
+
+        <input
+          type="text"
+          value={nome}
+          onChange={(e) => setNome(e.target.value)}
+          placeholder="Digite o nome da doença"
+        />
+
+        <input
+          type="text"
+          value={caracteristica}
+          onChange={(e) => setCaracteristica(e.target.value)}
+          placeholder="Digite a característica"
+        />
+
+        <p>Doença: {nome}</p>
+        <p>Característica: {caracteristica}</p>
+
+        <button onClick={salvarDoenca}>Cadastrar</button>
+      </div>
+    </>
+  );
+}
+
+export default CadastroDoenca;
