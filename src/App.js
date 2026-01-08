@@ -1,8 +1,8 @@
 import './App.css';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 
-import CadastrarUsuario from './view/usuario/cadastrar-usuario';
 import ListarUsuario from './view/usuario/listar-usuario';
+import CadastrarUsuario from './view/usuario/cadastro-usuario';
 
 function App() {
   return (
