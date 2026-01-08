@@ -17,4 +17,4 @@ function ListarServico() {
 
     )
 }
-export default ListarCliente;
+export default ListarServico;

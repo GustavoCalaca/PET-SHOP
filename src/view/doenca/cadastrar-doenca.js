@@ -1,10 +1,10 @@
 import { useState } from 'react';
 
-function CadastroDoenca() {
+function CadastrarDoenca() {
   const [nome, setNome] = useState('');
   const [caracteristica, setCaracteristica] = useState('');
 
-  function salvarDoenca() {
+  function CadastrarDoenca() {
     console.log('Nome da doença:', nome);
     console.log('Característica:', caracteristica);
   }
@@ -31,10 +31,10 @@ function CadastroDoenca() {
         <p>Doença: {nome}</p>
         <p>Característica: {caracteristica}</p>
 
-        <button onClick={salvarDoenca}>Cadastrar</button>
+        <button onClick={CadastrarDoenca}>Cadastrar</button>
       </div>
     </>
   );
 }
 
-export default CadastroDoenca;
+export default CadastrarDoenca;

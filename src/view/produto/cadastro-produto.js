@@ -1,6 +1,6 @@
 import { useState } from 'react';
 
-function CadastroProduto() {
+function CadastrarProduto() {
   const [nome, setNome] = useState('');
   const [preco, setPreco] = useState('');
 
@@ -37,4 +37,4 @@ function CadastroProduto() {
   );
 }
 
-export default CadastroProduto;
+export default CadastrarProduto;

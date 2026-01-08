@@ -17,4 +17,4 @@ function ListarDoenca() {
 
     )
 }
-export default ListarCliente;
+export default ListarDoenca;

@@ -1,6 +1,6 @@
 import { useState } from 'react';
 
-function CadastroServico() {
+function CadastrarServico() {
   const [nome, setNome] = useState('');
   const [preco, setPreco] = useState('');
   const [duracao, setDuracao] = useState('');
@@ -47,4 +47,4 @@ function CadastroServico() {
   );
 }
 
-export default CadastroServico;
+export default CadastrarServico;
