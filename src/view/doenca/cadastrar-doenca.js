@@ -9,6 +9,16 @@ function CadastrarDoenca() {
     console.log('Característica:', caracteristica);
   }
 
+// const response = await axios.post(
+    //   "http://localhost:3000/adddoenca",
+    //   usuario,
+    //   {
+    //     headers: {
+    //       "Content-Type": "application/json"
+    //     }
+    //   }
+    // );
+
   return (
     <>
       <div className='container'>

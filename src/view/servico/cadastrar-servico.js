@@ -11,6 +11,17 @@ function CadastrarServico() {
     console.log('Duração:', duracao);
   }
 
+// const response = await axios.post(
+    //   "http://localhost:3000/addservico",
+    //   usuario,
+    //   {
+    //     headers: {
+    //       "Content-Type": "application/json"
+    //     }
+    //   }
+    // );
+
+
   return (
     <>
       <div className='container'>

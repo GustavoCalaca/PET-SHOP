@@ -9,6 +9,18 @@ function CadastrarProduto() {
     console.log('Preço do produto:', preco);
   }
 
+  // const response = await axios.post(
+    //   "http://localhost:3000/addproduto",
+    //   usuario,
+    //   {
+    //     headers: {
+    //       "Content-Type": "application/json"
+    //     }
+    //   }
+    // );
+
+
+
   return (
     <div>
       <h2>Cadastro de Produto</h2>
